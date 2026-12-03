@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pikmin: Historia y Evolución en los Videojuegos</title>
+    <!-- Carga de Tailwind CSS para un diseño moderno, limpio y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de fuente Inter y Fredoka desde Google Fonts para un toque orgánico y legible -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Fredoka', 'sans-serif'],
+                    },
+                    colors: {
+                        forest: {
+                            50: '#f3f8f2',
+                            100: '#e2efe0',
+                            200: '#c6dfc2',
+                            500: '#4a8c43',
+                            700: '#2d5a27',
+                            800: '#244820',
+                            900: '#1c3819',
+                        },
+                        earth: {
+                            100: '#f5efe6',
+                            200: '#e8dec8',
+                            600: '#8c6d46',
+                            800: '#5c452b',
+                            900: '#3d2c1a',
+                        },
+                        pikmin: {
+                            red: '#e63946',
+                            yellow: '#ffb703',
+                            blue: '#219ebc',
+                            purple: '#7209b7',
+                            white: '#f8f9fa',
+                            rock: '#495057',
+                            winged: '#ff70a6',
+                            ice: '#90e0ef',
+                            glow: '#80ed99'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-forest-50 text-earth-900 font-sans antialiased selection:bg-forest-200 selection:text-forest-900">
+
+    <!-- Cabecera Principal inspirada en la naturaleza y las flores de Pikmin -->
+    <header class="relative bg-gradient-to-br from-forest-800 via-forest-700 to-forest-900 text-white overflow-hidden shadow-lg">
+        <!-- Elementos decorativos orgánicos de fondo (hojas/círculos suaves) -->
+        <div class="absolute -top-24 -left-24 w-72 h-72 bg-forest-500 rounded-full opacity-20 blur-2xl"></div>
+        <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-pikmin-yellow rounded-full opacity-15 blur-3xl"></div>
+
+        <div class="max-w-5xl mx-auto px-6 py-16 md:py-24 relative z-10 text-center">
+            <!-- Insignia decorativa con los 3 colores clásicos -->
+            <div class="inline-flex items-center space-x-2 bg-forest-900/60 backdrop-blur-sm px-4 py-1.5 rounded-full border border-forest-500/30 mb-6">
+                <span class="w-3 h-3 rounded-full bg-pikmin-red inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-pikmin-yellow inline-block"></span>
+                <span class="w-3 h-3 rounded-full bg-pikmin-blue inline-block"></span>
+                <span class="text-xs font-medium tracking-wider uppercase text-forest-100 ml-1">Una obra maestra de Nintendo</span>
+            </div>
+
+            <h1 class="font-display text-4xl md:text-6xl font-bold tracking-tight mb-4 drop-shadow-sm">
+                El Mundo de <span class="text-pikmin-yellow">Pikmin</span>
+            </h1>
+            <p class="text-lg md:text-xl text-forest-100 max-w-2xl mx-auto font-normal leading-relaxed">
+                Un viaje microscópico por la historia, evolución y estrategia de una de las franquicias más creativas e innovadoras de los videojuegos.
+            </p>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-20">
+
+        <!-- Sección 1: Introducción a la franquicia -->
+        <section class="bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-forest-100">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="flex-1 space-y-4">
+                    <div class="inline-block px-3 py-1 rounded-full bg-forest-100 text-forest-800 text-xs font-semibold uppercase tracking-wide">
+                        El Origen
+                    </div>
+                    <h2 class="font-display text-3xl font-bold text-forest-900">
+                        La inspiración en el jardín de Shigeru Miyamoto
+                    </h2>
+                    <p class="text-earth-800 leading-relaxed">
+                        Nacida de la mente del legendario diseñador <strong>Shigeru Miyamoto</strong>, la franquicia <em>Pikmin</em> surgió mientras observaba cómo las hormigas trabajaban en equipo transportando hojas y objetos en su propio jardín. Miyamoto imaginó un juego donde los jugadores pudieran dirigir a decenas de pequeñas criaturas vegetales para explorar un mundo gigante lleno de peligros cotidianos.
+                    </p>
+                    <p class="text-earth-800 leading-relaxed">
+                        Combinando la <strong>estrategia en tiempo real (RTS)</strong> con la exploración, la resolución de acertijos y la gestión del tiempo, Nintendo creó en 2001 una experiencia única: diminutos seres mitad planta y mitad animal que siguen fielmente las órdenes de exploradores espaciales varados en un planeta misterioso (PNF-404).
+                    </p>
+                </div>
+
+                <!-- Ilustración minimalista hecha con formas puras CSS/Tailwind -->
+                <div class="w-full md:w-64 h-64 bg-earth-100 rounded-2xl flex flex-col items-center justify-center p-6 border border-earth-200 shrink-0 relative overflow-hidden">
+                    <!-- Tallo y flor CSS -->
+                    <div class="w-2 h-16 bg-forest-500 rounded-t-full relative flex justify-center">
+                        <!-- Pétalos de la flor -->
+                        <div class="w-8 h-8 bg-white rounded-full -top-4 absolute shadow-sm flex items-center justify-center border border-forest-100">
+                            <div class="w-3 h-3 bg-pikmin-yellow rounded-full"></div>
+                        </div>
+                    </div>
+                    <!-- Cuerpo estilizado -->
+                    <div class="w-16 h-20 bg-pikmin-red rounded-full -mt-2 shadow-md flex items-center justify-center gap-3">
+                        <div class="w-3.5 h-3.5 bg-white rounded-full flex items-center justify-center">
+                            <div class="w-1.5 h-1.5 bg-black rounded-full"></div>
+                        </div>
+                        <div class="w-3.5 h-3.5 bg-white rounded-full flex items-center justify-center">
+                            <div class="w-1.5 h-1.5 bg-black rounded-full"></div>
+                        </div>
+                    </div>
+                    <span class="mt-4 text-xs font-semibold text-earth-600 uppercase tracking-wider">Símbolo de la serie</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Línea de tiempo de la evolución cronológica -->
+        <section>
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-forest-600 font-semibold text-sm uppercase tracking-wider">Cronología</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-forest-900 mt-1">
+                    Evolución a través de las generaciones
+                </h2>
+                <p class="text-earth-700 mt-3">
+                    Desde Nintendo GameCube hasta Nintendo Switch, así ha crecido y evolucionado la saga a lo largo de más de dos décadas.
+                </p>
+            </div>
+
+            <!-- Contenedor de la Línea de Tiempo -->
+            <div class="relative border-l-4 border-forest-200 ml-4 md:ml-8 space-y-8 pb-4">
+
+                <!-- 2001: Pikmin -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-pikmin-red border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Pikmin</h3>
+                            <span class="px-3 py-1 bg-earth-100 text-earth-800 text-xs font-bold rounded-full">2001 • Nintendo GameCube</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            El debut de la franquicia. Seguimos al <strong>Capitán Olimar</strong>, quien tiene solo 30 días para recuperar las 30 piezas de su nave Dolphin antes de que falle su soporte vital. Introdujo a los Pikmin Rojos, Amarillos y Azules, sentando las bases de la gestión de grupos y el ciclo día/noche.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2004: Pikmin 2 -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-pikmin-purple border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Pikmin 2</h3>
+                            <span class="px-3 py-1 bg-earth-100 text-earth-800 text-xs font-bold rounded-full">2004 • Nintendo GameCube</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            Eliminó el límite estricto de 30 días para fomentar la exploración libre. Olimar regresa acompañado de <strong>Luis</strong> para saldar la deuda de su empresa recolectando tesoros (objetos cotidianos humanos). Añadió cuevas subterráneas generadas proceduralmente, modo multijugador y a los Pikmin Morados y Blancos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2013: Pikmin 3 -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-pikmin-rock border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Pikmin 3</h3>
+                            <span class="px-3 py-1 bg-earth-100 text-earth-800 text-xs font-bold rounded-full">2013 • Wii U</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            El salto a la alta definición. Tres nuevos exploradores del planeta Koppai (Alph, Brittany y Charlie) buscan semillas de frutas para salvar a su mundo de la hambruna. Permitió alternar entre tres capitanes simultáneamente para optimizar tareas e introdujo a los Pikmin Roca y Alados.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2017: Hey! Pikmin -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-pikmin-yellow border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Hey! Pikmin</h3>
+                            <span class="px-3 py-1 bg-earth-100 text-earth-800 text-xs font-bold rounded-full">2017 • Nintendo 3DS</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            Un spin-off que transformó la fórmula clásica en un juego de plataformas y puzles en 2D de desplazamiento lateral. Utilizando la pantalla táctil de la portátil, los jugadores lanzaban Pikmin para superar obstáculos y recolectar lustronio.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2020: Pikmin 3 Deluxe -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-pikmin-winged border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Pikmin 3 Deluxe</h3>
+                            <span class="px-3 py-1 bg-earth-100 text-earth-800 text-xs font-bold rounded-full">2020 • Nintendo Switch</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            La versión definitiva de la tercera entrega que revitalizó la popularidad de la saga. Incorporó juego cooperativo para dos jugadores en toda la campaña principal, misiones secundarias protagonizadas por Olimar y Luis, la Piklopedia y mejoras de accesibilidad.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2021: Pikmin Bloom -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-forest-500 border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Pikmin Bloom</h3>
+                            <span class="px-3 py-1 bg-earth-100 text-earth-800 text-xs font-bold rounded-full">2021 • iOS y Android</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            Desarrollado junto a Niantic, este título de realidad aumentada lleva a los Pikmin al mundo real. Fomenta salir a caminar para hacer crecer plántulas, plantar flores virtuales en el mapa y coleccionar Pikmin disfrazados según los lugares visitados.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2023: Pikmin 4 -->
+                <article class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-3.5 top-1.5 w-6 h-6 rounded-full bg-pikmin-ice border-4 border-forest-50 shadow-sm"></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-forest-100 hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="font-display text-xl font-bold text-forest-900">Pikmin 4</h3>
+                            <span class="px-3 py-1 bg-forest-100 text-forest-800 text-xs font-bold rounded-full">2023 • Nintendo Switch</span>
+                        </div>
+                        <p class="text-earth-800 text-sm md:text-base leading-relaxed">
+                            La entrega más ambiciosa y exitosa en ventas de la historia de la serie. Permitió crear un personaje personalizado en la Brigada de Rescate, introdujo al inseparable perro espacial <strong>Ochin</strong>, las expediciones nocturnas, las batallas Dandori y los nuevos Pikmin Gélidos y Luminosos.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección 3: Tipos de Pikmin más emblemáticos -->
+        <section>
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-forest-600 font-semibold text-sm uppercase tracking-wider">Piklopedia</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-forest-900 mt-1">
+                    Especies de Pikmin
+                </h2>
+                <p class="text-earth-700 mt-3">
+                    Cada especie posee rasgos físicos y habilidades únicas esenciales para superar los peligros del entorno.
+                </p>
+            </div>
+
+            <!-- Cuadrícula responsiva de tarjetas de Pikmin -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- 1. Pikmin Rojo -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-red flex items-center justify-center shadow-inner shrink-0 relative">
+                                <div class="w-3 h-1.5 bg-red-900/40 rounded-full"></div> <!-- Nariz característica -->
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Rojo</h3>
+                                <span class="text-xs font-medium text-pikmin-red bg-red-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin (2001)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Reconocibles por su nariz puntiaguda. Son completamente <strong>inmunes al fuego</strong> y poseen una fuerza de ataque superior en combate frente a otras especies básicas.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. Pikmin Amarillo -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS con "orejas" -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-yellow flex items-center justify-center shadow-inner shrink-0 relative">
+                                <div class="flex justify-between w-8">
+                                    <span class="w-2 h-3 bg-yellow-700/30 rounded-full -rotate-12"></span>
+                                    <span class="w-2 h-3 bg-yellow-700/30 rounded-full rotate-12"></span>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Amarillo</h3>
+                                <span class="text-xs font-medium text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin (2001)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Con grandes estructuras similares a orejas, son extremadamente ligeros: pueden ser <strong>lanzados a gran altura</strong>, excavan más rápido y conducen o resisten la electricidad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3. Pikmin Azul -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS con "boca/branquias" -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-blue flex items-center justify-center shadow-inner shrink-0">
+                                <div class="w-3.5 h-2 bg-sky-950/40 rounded-full mt-2"></div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Azul</h3>
+                                <span class="text-xs font-medium text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin (2001)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Poseen branquias que parecen una boca. Son los únicos capaces de <strong>respirar y nadar bajo el agua</strong> sin ahogarse, permitiendo explorar zonas sumergidas.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4. Pikmin Morado -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS robusta -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-purple flex items-center justify-center shadow-inner shrink-0">
+                                <div class="flex gap-2 -mt-2">
+                                    <span class="w-1.5 h-2.5 bg-purple-300/60 rounded-full"></span>
+                                    <span class="w-1.5 h-2.5 bg-purple-300/60 rounded-full"></span>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Morado</h3>
+                                <span class="text-xs font-medium text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin 2 (2004)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Corpulento y con pequeños pelos en la cabeza. Aunque se mueve despacio, posee la <strong>fuerza de carga de 10 Pikmin</strong> y aturde a los enemigos al caer sobre ellos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5. Pikmin Blanco -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS con ojos rojos -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-white border-2 border-gray-200 flex items-center justify-center shadow-inner shrink-0 gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-pikmin-red"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-pikmin-red"></span>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Blanco</h3>
+                                <span class="text-xs font-medium text-gray-600 bg-gray-100 px-2.5 py-0.5 rounded-full">Debut: Pikmin 2 (2004)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Pequeños, muy veloces y de ojos rojos. Son <strong>inmunes al veneno</strong>, pueden detectar objetos enterrados bajo tierra y envenenan a cualquier depredador que los devore.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 6. Pikmin Roca -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS poligonal/roca -->
+                            <div class="w-12 h-12 rounded-xl rotate-6 bg-pikmin-rock flex items-center justify-center shadow-inner shrink-0">
+                                <div class="w-5 h-5 border-2 border-gray-400/40 rounded-sm -rotate-6"></div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Roca</h3>
+                                <span class="text-xs font-medium text-slate-700 bg-slate-100 px-2.5 py-0.5 rounded-full">Debut: Pikmin 3 (2013)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Recubiertos de piedra dura. No pueden ser aplastados ni empalados, y su impacto al ser lanzados es ideal para <strong>romper cristales y corazas</strong> resistentes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 7. Pikmin Alado -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS con alas -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-winged flex items-center justify-center shadow-inner shrink-0">
+                                <div class="flex items-center gap-1">
+                                    <span class="w-3 h-2 bg-white/80 rounded-full -rotate-12"></span>
+                                    <span class="w-3 h-2 bg-white/80 rounded-full rotate-12"></span>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Alado</h3>
+                                <span class="text-xs font-medium text-pink-700 bg-pink-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin 3 (2013)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            De color rosa y con diminutas alas. Pueden <strong>volar sobre el agua y obstáculos</strong>, transportar objetos por el aire tomando atajos y atacar enemigos aéreos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 8. Pikmin Gélido -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS cristalina -->
+                            <div class="w-12 h-12 rounded-2xl bg-pikmin-ice flex items-center justify-center shadow-inner shrink-0">
+                                <div class="w-4 h-4 bg-white/70 rotate-45 rounded-xs"></div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Gélido</h3>
+                                <span class="text-xs font-medium text-cyan-800 bg-cyan-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin 4 (2023)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Compuestos de hielo sólido. Son capaces de <strong>congelar cuerpos de agua</strong> para crear puentes transitables y paralizar temporalmente a los enemigos en bloques de hielo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 9. Pikmin Luminoso -->
+                <div class="bg-white rounded-2xl p-6 border border-forest-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <!-- Insignia CSS brillante -->
+                            <div class="w-12 h-12 rounded-2xl bg-forest-900 flex items-center justify-center shadow-inner shrink-0">
+                                <div class="w-5 h-5 rounded-full bg-pikmin-glow shadow-[0_0_12px_#80ed99]"></div>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-forest-900">Pikmin Luminoso</h3>
+                                <span class="text-xs font-medium text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full">Debut: Pikmin 4 (2023)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-earth-800 leading-relaxed">
+                            Criaturas espectrales bioluminiscentes que aparecen durante la noche y en cuevas. Son inmunes a todos los elementos y pueden agruparse para lanzar un <strong>rayo aturdidor</strong>.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página sencillo y natural -->
+    <footer class="bg-forest-900 text-forest-200 py-10 mt-16 border-t border-forest-800">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-display font-semibold text-white text-lg">Crónicas del Planeta PNF-404</p>
+                <p class="text-xs text-forest-200/80 mt-1">
+                    Página tributo informativa sobre la historia y evolución de la franquicia Pikmin.
+                </p>
+            </div>
+            <div class="text-xs text-forest-200/70">
+                Pikmin y sus personajes son marcas registradas de Nintendo.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
